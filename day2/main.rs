@@ -22,7 +22,7 @@ fn step2(inp: &str, colors: &[char]) {
 }
 fn main() {
     let line = std::fs::read_to_string("input.txt").unwrap();
-    let inp= line.trim();
+    let inp = line.trim();
     let colors: Vec<char> = vec!['r', 'o', 'y', 'g', 'b', 'v'];
     step1(inp, &colors);
     step2(inp, &colors);
